@@ -1,0 +1,12 @@
+# environnement et caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# résultats d'entraînement (régénérables)
+runs/
+models/*.pt
+Notebook/ppo_results.png
+
+# logs
+*.log

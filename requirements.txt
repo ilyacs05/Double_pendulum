@@ -1,0 +1,6 @@
+torch>=2.0
+gymnasium[mujoco]>=1.0
+numpy
+matplotlib
+tqdm
+pygame-ce        # visualisation (src/visualize.py) ; même API que pygame, compatible Python 3.14
